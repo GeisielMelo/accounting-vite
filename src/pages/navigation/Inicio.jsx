@@ -28,8 +28,8 @@ const Inicio = () => {
   return (
     <Wrapper>
       <Container>
-        <Title>Accounting-app</Title>
-        <Subtitle>Bem vindo ao sistema de gerenciamento de contas</Subtitle>
+        <Title>Sistema</Title>
+        <Subtitle>Bem vindo ao sistema de gerenciamento</Subtitle>
         <Subtitle>
           Para melhor experiencia em dispositivos moveis como Tablets ou Celulares utilize o modo Rotação automática {<ScreenRotationIcon />}
         </Subtitle>
