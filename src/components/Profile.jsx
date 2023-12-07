@@ -120,8 +120,8 @@ const Profile = () => {
 
       {menuOpen && (
         <Menu ref={menuRef}>
-          <Name>User Name</Name>
-          <Email>app@email.com</Email>
+          <Name>Username</Name>
+          <Email>email@email.com</Email>
           <Line />
           <Option onClick={() => navigate("/")}>Logout</Option>
         </Menu>
