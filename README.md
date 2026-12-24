@@ -4,13 +4,9 @@ Accounting-app is a prototype of a front-end interface with basic styles for a f
 
 > **Note**: This is just a frontend interface. You can simulate authentication by checking the 'DEBUG' checkbox.
 
-## Deploy
-
-[Demo](https://accounting-app-geisielmelo.vercel.app/) hosted with Vercel. 
-
 ## Preview
 
-![demo](https://github.com/GeisielMelo/Accounting-app/blob/main/public/preview.png?raw=true)
+![demo](public/preview.png)
 
 ## Features
 
