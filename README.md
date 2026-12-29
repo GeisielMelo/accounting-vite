@@ -1,33 +1,54 @@
-# Accounting App
+<p align="center">
+  <img alt="" src="public/icon.svg" width="56" />
+</p>
+<h1 align="center">Accounting</h1>
+<p align="center">
+  Turn a client's bank statement into journal entries, with rules that fill in the accounts.
+</p>
+<p align="center">
+  <a href="https://geisiel.com"><b>Portfolio</b></a>
+</p>
 
-Accounting-app is a prototype of a front-end interface with basic styles for a fictional accounting application, where a client can manage their bills and perform other tasks. The main objective here is to build a multifunctional interface without refreshing the application on every click.
+<p align="center">
+  <img alt="A bakery's bank statement with nine lines to review, and the debit and credit of the selected one" src="docs/statement.png" width="720" />
+</p>
 
-> **Note**: This is just a frontend interface. You can simulate authentication by checking the 'DEBUG' checkbox.
+It is made for an accounting office that looks after several companies. You choose the account for a supplier once, save it as a rule, and the other lines from that supplier are filled in for you.
 
-## Preview
+## What you see
 
-![demo](public/preview.png)
+| Page | What you do there |
+| --- | --- |
+| All clients | See who still has lines to review and who is ready to export |
+| Statement | Choose the account for each line and see its debit and credit |
+| Accounts | Check the totals of each account and its groups |
+| Rules | See which texts fill in which account, and remove the ones you no longer want |
 
-## Features
+You can also import a statement as a CSV file and download the journal as another one. Lines that are already in the statement are skipped.
 
-- Responsive Design
-- Seamless Navigation (No page refresh on every click)
-- Engaging Home Landing Page
-- User-friendly Login, Registration, and Forgot Account Pages
-- Client Area with all functionalities.
+## Limits
 
-## Tech Stack
+This is an interface with made-up companies and figures. It has no server or sign-in, and your changes are lost when you reload the page.
 
-- React
-- React Table
-- CSS
-- Styled Components
-- HTML
+## Tech stack
+
+- **React** and **Vite**
+- **shadcn/ui** with **Tailwind CSS** for the components
+- **Vitest** and **Testing Library** for the accounting rules and the screens
+
+## Running it
+
+You need Node.js 24 or later.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173. To try an import, open Oakridge Dental Care and use the sample file.
+
+`npm test` runs the tests.
 
 ## License
 
-- [MIT](https://choosealicense.com/licenses/mit/)
-
-## Authors
-
-- [GeisielMelo](https://www.github.com/GeisielMelo)
+[MIT](LICENSE)
