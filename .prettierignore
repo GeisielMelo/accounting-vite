@@ -1,0 +1,5 @@
+README.md
+dist
+package-lock.json
+src/data/statements
+vercel.json
