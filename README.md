@@ -13,7 +13,7 @@
   <img alt="A bakery's bank statement with nine lines to review, and the debit and credit of the selected one" src="docs/statement.png" width="720" />
 </p>
 
-It is made for an accounting office that looks after several companies. You choose the account for a supplier once, save it as a rule, and the other lines from that supplier are filled in for you.
+It's for accounting offices that handle several companies. Choose an account for a supplier once and save it as a rule, and the app fills in the other lines from that supplier.
 
 ## What you see
 
@@ -24,11 +24,11 @@ It is made for an accounting office that looks after several companies. You choo
 | Accounts | Check the totals of each account and its groups |
 | Rules | See which texts fill in which account, and remove the ones you no longer want |
 
-You can also import a statement as a CSV file and download the journal as another one. Lines that are already in the statement are skipped.
+Statements come in as CSV files, and you can download the journal as CSV too. Importing skips lines that are already in the statement.
 
 ## Limits
 
-This is an interface with made-up companies and figures. It has no server or sign-in, and your changes are lost when you reload the page.
+The companies and figures are made up. There is no server or sign-in, so reloading the page undoes your changes.
 
 ## Tech stack
 
